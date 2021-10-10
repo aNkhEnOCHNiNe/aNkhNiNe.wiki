@@ -1,4 +1,4 @@
-## Welcome To My Project## 
+### Welcome To My Project
 
 I am currently trying to create an interactive Wiki and am looking for **contributors** to help.  There are a few things you should know before you ask to be a contributor.
 
